@@ -1,0 +1,69 @@
+{
+  "benefits": [
+    {
+      "title": "Partner Discounts",
+      "description": "Earn attractive discounts and margins on all A2000 product subscriptions through your unique referral link."
+    },
+    {
+      "title": "Partner Dashboard",
+      "description": "Easily manage and retrieve time-sensitive details of your clients’ accounts via the Partner Dashboard."
+    },
+    {
+      "title": "Online Training",
+      "description": "Advance your skills with videos, webinars, and onboarding guides available in our Online Academies."
+    },
+    {
+      "title": "Sales & Tech Support",
+      "description": "Get direct support from your dedicated Account Manager, with phone assistance for Certified Partners."
+    },
+    {
+      "title": "Lead Generation",
+      "description": "Top partners will be invited to join co-branded marketing initiatives that raise awareness and generate quality leads."
+    },
+    {
+      "title": "Exclusive News & Events",
+      "description": "Stay updated on products and campaigns with exclusive invites to pre-release software testing and events."
+    },
+    {
+      "title": "Professional Account",
+      "description": "Receive a free Professional account to keep your practice current with latest features and compliance."
+    },
+    {
+      "title": "Point of Differentiation",
+      "description": "Stand out by becoming a Certified Partner and help your clients achieve greater long-term success."
+    },
+    {
+      "title": "Marketing Materials",
+      "description": "Access branded collaterals, giveaways, tailored campaigns, and digital toolkits to support your marketing efforts."
+    }
+  ],
+  "types": [
+    {
+      "title": "Certified Partners",
+      "paragraphs": [
+        "Become a Certified Partner with A2000 and unlock new growth opportunities.",
+        "If you excel in selling and implementing accounting or ERP systems, help clients migrate from outdated software to our streamlined cloud platforms. Supported by our local Country Distributor network, Certified Partners earn recurring commissions and offer professional services like training, opening fresh revenue streams.",
+        "Join our trusted partner network and start your rewarding journey today."
+      ],
+      "image": "partner-certified.webp"
+    },
+    {
+      "title": "Country Distributors",
+      "paragraphs": [
+        "Join A2000 as a Country Distributor and lead cloud-based ERP adoption in your market.",
+        "If you have a strong partner network, collaborate with us to customize solutions tailored to local needs while building a robust support system for partners and clients. Together, we will ensure smooth implementation, reliable ongoing assistance, and effective training, creating a foundation for long-term success and market growth.",
+        "Partner with us to transform the ERP landscape together today."
+      ],
+      "image": "partner-country.webp"
+    },
+    {
+      "title": "Integration Partners",
+      "paragraphs": [
+        "Partner with A2000 as an Integration Partner to take your business to new heights.",
+        "If you offer E-commerce, HR, or CRM software, apply today to gain access to our API documentation and unlock growth opportunities. Expand your customer base by reaching A2000 users, and enhance your software’s capabilities with seamless, well-tested integrations that deliver a better user experience.",
+        "Become part of our partner network and start growing your business today."
+      ],
+      "image": "partner-integration.webp"
+    }
+  ]
+}
