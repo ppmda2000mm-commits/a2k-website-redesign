@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # A2000 Website
 
 A modern, responsive corporate website developed for **A2000**, presenting the company's business activities, solutions, subsidiaries, partnerships, and corporate information through a redesigned web experience.
@@ -117,3 +118,7 @@ For business inquiries, please visit the official A2000 website.
 ---
 
 Developed as a corporate website redesign project for **A2000**.
+=======
+# a2k-website-redesign
+A modern redesign of A2000 corporate website, built with React, Vite, and Tailwind CSS.
+>>>>>>> 33820c051a00451f22a69e5693cc6d0fcce10366
